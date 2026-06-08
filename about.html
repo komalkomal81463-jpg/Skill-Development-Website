@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+        }
+
+        /* NAVBAR */
+
+        .navbar{
+            background:#1e293b;
+            padding:18px 30px;
+            margin:10px;
+            border-radius:18px;
+        }
+
+        .navbar ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            gap:40px;
+        }
+
+        .navbar a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .navbar a:hover{
+            color:#38bdf8;
+        }
+
+        /* ABOUT SECTION */
+
+        .about{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:70px;
+            flex-wrap:wrap;
+            gap:40px;
+        }
+
+        .about-text{
+            max-width:650px;
+        }
+
+        .about-text h1{
+            font-size:55px;
+            color:#1e293b;
+            margin-bottom:25px;
+        }
+
+        .about-text p{
+            font-size:21px;
+            color:#444;
+            line-height:1.9;
+            margin-bottom:20px;
+        }
+
+        .about-text button{
+            padding:12px 28px;
+            border:none;
+            background:#38bdf8;
+            color:white;
+            font-size:18px;
+            border-radius:10px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .about-text button:hover{
+            background:#0ea5e9;
+        }
+
+        .about img{
+            width:420px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* EXTRA SECTION */
+
+        .mission{
+            background:white;
+            margin:40px;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .mission h2{
+            color:#1e293b;
+            font-size:40px;
+            margin-bottom:20px;
+        }
+
+        .mission p{
+            font-size:20px;
+            line-height:1.8;
+            color:#444;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <ul>
+
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="products.html">PRODUCTS</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ABOUT US -->
+
+    <section class="about">
+
+        <div class="about-text">
+
+            <h1>About Us</h1>
+
+            <p>
+                We are dedicated to helping students and beginners learn modern
+                technology in a simple and practical way. Our platform focuses on
+                programming, web development, and digital skills that are useful
+                in today’s world.
+            </p>
+
+            <p>
+                Our goal is to create a learning environment where everyone can
+                improve their knowledge, build confidence, and grow step by step
+                with easy explanations and practical examples.
+            </p>
+
+            <button>Learn More</button>
+
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+
+    </section>
+
+    <!-- MISSION -->
+
+    <section class="mission">
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Our mission is to make learning technology simple, accessible,
+            and meaningful for everyone. We believe education and digital
+            skills can help people create a better future.
+        </p>
+
+    </section>
+
+</body>
+</html>

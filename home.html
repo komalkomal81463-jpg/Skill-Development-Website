@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home - Skill Development</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+        }
+
+        /* NAVBAR */
+
+        .navbar{
+            background-color:#1e293b;
+            padding:18px 30px;
+            border-radius:18px;
+            margin:10px;
+        }
+
+        .navbar ul{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            list-style:none;
+            flex-wrap:wrap;
+        }
+
+        .navbar li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            font-weight:bold;
+            padding:8px 12px;
+            transition:0.3s;
+        }
+
+        .navbar li a:hover{
+            background:#38bdf8;
+            border-radius:10px;
+        }
+
+        .searchbar input{
+            padding:8px 15px;
+            border-radius:20px;
+            border:2px solid #38bdf8;
+            width:180px;
+        }
+
+        /* HOME SECTION */
+
+        .home{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:60px;
+            flex-wrap:wrap;
+        }
+
+        .home-text{
+            max-width:600px;
+        }
+
+        .home-text h1{
+            font-size:55px;
+            color:#1e293b;
+            margin-bottom:20px;
+        }
+
+        .home-text p{
+            font-size:22px;
+            line-height:1.8;
+            color:#444;
+            margin-bottom:25px;
+        }
+
+        .home-text button{
+            padding:12px 28px;
+            border:none;
+            background:#38bdf8;
+            color:white;
+            font-size:18px;
+            border-radius:10px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .home-text button:hover{
+            background:#0ea5e9;
+        }
+
+        .home img{
+            width:420px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <ul>
+
+            <li><a href="#">HOME</a></li>
+
+            <li><a href="about.html">ABOUT US</a></li>
+
+            <li><a href="products.html">PRODUCTS</a></li>
+
+            <li><a href="contact.html">CONTACT US</a></li>
+
+            <div class="searchbar">
+                <input type="text" placeholder="Search Here">
+            </div>
+
+        </ul>
+
+    </nav>
+
+    <!-- HOME PAGE -->
+
+    <section class="home">
+
+        <div class="home-text">
+
+            <h1>Skill Development</h1>
+
+            <p>
+                Welcome to our Skill Development platform where students and beginners
+                can learn programming, web development, and digital skills in a simple
+                and practical way. Our mission is to make learning easy, modern,
+                and accessible for everyone.
+            </p>
+
+            <button>Explore More</button>
+
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+    </section>
+
+</body>
+</html>

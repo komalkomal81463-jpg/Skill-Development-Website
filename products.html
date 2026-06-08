@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+        }
+
+        /* NAVBAR */
+
+        .navbar{
+            background:#1e293b;
+            padding:18px 30px;
+            margin:10px;
+            border-radius:18px;
+        }
+
+        .navbar ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            gap:40px;
+        }
+
+        .navbar a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .navbar a:hover{
+            color:#38bdf8;
+        }
+
+        /* PRODUCTS */
+
+        .products-section{
+            text-align:center;
+            padding:60px 30px;
+        }
+
+        .products-section h1{
+            font-size:55px;
+            color:#1e293b;
+            margin-bottom:20px;
+        }
+
+        .products-section p{
+            font-size:20px;
+            color:#555;
+            margin-bottom:50px;
+            line-height:1.8;
+        }
+
+        .products{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            width:320px;
+            padding:20px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            border-radius:15px;
+            margin-bottom:20px;
+        }
+
+        .card h2{
+            color:#1e293b;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            font-size:18px;
+            color:#444;
+            line-height:1.7;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <ul>
+
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="about.html">ABOUT US</a></li>
+            <li><a href="#">PRODUCTS</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section">
+
+        <h1>Our Products</h1>
+
+        <p>
+            We provide learning resources and skill development programs
+            designed to help students and beginners improve their technology
+            and digital knowledge.
+        </p>
+
+        <div class="products">
+
+            <!-- CARD 1 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop">
+
+                <h2>Web Development</h2>
+
+                <p>
+                    Learn HTML, CSS, JavaScript, and responsive web design
+                    with practical projects and modern techniques.
+                </p>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop">
+
+                <h2>Programming</h2>
+
+                <p>
+                    Improve your coding skills with beginner-friendly
+                    tutorials, exercises, and real-world examples.
+                </p>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop">
+
+                <h2>Digital Skills</h2>
+
+                <p>
+                    Explore technology, computer tools, and digital
+                    knowledge important for modern careers and learning.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
